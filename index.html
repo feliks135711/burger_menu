@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <picture class="header__image">
+            <source srcset="img/header-mobile-p.png" media="(max-width:430px)">
+            <source srcset="img/header-mobile-l.png" media="(max-width:1000px) and (max-height:430px)">
+            <source srcset="img/header-tablet-p.png" media="(max-width:1023px) and (max-height:1367px)">
+            <source srcset="img/header-tablet-l.png" media="(max-width:1367px) and (max-height:1025px)">
+            <source srcset="img/header-desktop.png" media="(min-width:1368px)">
+            <img src="img/header-mobile-p.png" alt="растение в стиле изометри на зеленом фоне">
+        </picture>
+        <h1 class="header_title">твой <span class="header_title-green">зеленый</span> <span
+                class="header_title-blue">комнатный</span> друг</h1>
+    </header>
+
+    <nav class="nav">
+        <input class="nav-toggler" type="checkbox">
+        <div class="nav_top">
+            <a class="nav_link" href=""><img class="nav_link-img" src="img/logo.svg" alt=""></a>
+            <div class="nav_bars">
+                <div class="nav_bars-1"></div>
+                <div class="nav_bars-2"></div>
+                <div class="nav_bars-3"></div>
+            </div>
+        </div>
+        <div class="nav_bottom">
+            <a class="nav_bottom-link" href="">Доставка</a>
+            <a class="nav_bottom-link" href="">Наша фишка</a>
+            <a class="nav_bottom-link" href="">Топ растений</a>
+            <a class="nav_bottom-link" href="">Карта</a>
+            <a class="nav_bottom-link" href="">Заказ звонка</a>
+        </div>
+
+    </nav>
+
+    <div class="desktop_nav">
+        <a class="nav_link" href=""><img class="nav_link-img" src="img/logo.svg" alt=""></a>
+        <div class="nav_right">
+            <a class="nav_right-link" href="">Доставка</a>
+            <a class="nav_right-link" href="">Наша фишка</a>
+            <a class="nav_right-link" href="">Топ растений</a>
+            <a class="nav_right-link" href="">Карта</a>
+            <a class="nav_right-link" href="">Заказ звонка</a>
+        </div>
+    </div>
+
+    <section class="info">
+        <div class="info_top">
+            <div class="info_box">
+                <img class="info-img" src="img/section2-logo.svg" alt="">
+                <h2 class="info_title">Комнатные растения с доставкой</h2>
+            </div>
+            <p class="info_text">Заказывай у нас комнатные растения. Доставка бесплатно. А еще мы будем раз в месяц
+                привозить тебе необходимые вещи, чтобы растение цвело и доставляло тебе радость</p>
+        </div>
+        <div class="info_bottom">
+            <div class="info_box">
+                <img class="info-img" src="img/section3-logo.svg" alt="">
+                <h2 class="info_title">Селекция будущего</h2>
+            </div>
+            <p class="info_text">Наши растения выведены с использованием современной генной инженерии и последних
+                достижений садоводства. Они неприхотливы, но при этом выделяют в 100 раз больше кислорода чем обычные
+                растения</p>
+        </div>
+    </section>
+    <section class="plants">
+        <h2 class="plants_title">Топ наших растений</h2>
+        <div class="plants_box">
+            <img class="plants-img" src="img/bestsellers1.png" alt="">
+            <h3 class="plants_text text1">Растение 1</h3>
+        </div>
+        <div class="plants_box">
+            <img class="plants-img" src="img/bestsellers2.png" alt="">
+            <h3 class="plants_text text2">Растение 2</h3>
+        </div>
+        <div class="plants_box">
+            <img class="plants-img" src="img/bestsellers3.png" alt="">
+            <h3 class="plants_text text3">Растение 3</h3>
+        </div>
+        <div class="plants_box">
+            <img class="plants-img" src="img/bestsellers4.png" alt="">
+            <h3 class="plants_text text4">Растение 4</h3>
+        </div>
+    </section>
+    <footer class="footer">
+        <h2 class="footer_title">Заказать обратный звонок</h2>
+        <form class="form" action="">
+            <p class="form_text">E-mail</p>
+            <input class="form_input" type="text">
+            <p class="form_text">Телефон для связи</p>
+            <input class="form_input" type="text">
+            <img class="form_img" src="img/btn-icon.png" alt="">
+            <button class="form_button">Отправить данные</button>
+        </form>
+    </footer>
+
+</body>
+
+</html>
